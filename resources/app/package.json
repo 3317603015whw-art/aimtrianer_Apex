@@ -1,0 +1,39 @@
+{
+  "name": "apex-aim-trainer",
+  "productName": "Apex Aim Trainer",
+  "version": "1.0.0",
+  "description": "A standalone FPS aim trainer",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "electron:start": "electron .",
+    "electron:build": "npm run build && electron-builder -w"
+  },
+  "build": {
+    "appId": "com.apex.aimtrainer",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/main.js"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cannon-es": "^0.20.0",
+    "three": "^0.184.0",
+    "vite": "^8.0.16"
+  },
+  "devDependencies": {
+    "electron": "^42.4.0",
+    "electron-builder": "^26.15.2",
+    "electron-packager": "^17.1.2"
+  }
+}
